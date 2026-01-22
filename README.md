@@ -1,5 +1,6 @@
 # Win11Debloat
-Windows 11 debloat and privacy hardening template for gamers and I.T environments. Tested on the latest Windows 11 releases, removes common bloatware while preserving gaming functionality where appropriate. Disables Copilot and Recall, prevents reinstallation via Windows Updates, and is customizable for individual environments.
+Windows 11 debloat and privacy hardening template for gamers and I.T environments. Tested on the latest Windows 11 releases, removes common bloatware while preserving gaming functionality where appropriate. Disables Copilot and Recall, prevents reinstallation via Windows Updates, and is customizable for individual environments. 
+For I.T Enterprise if want to keep Microsoft Teams, you can make the changes in the Win11Debloat.ps1.
 
 Windows 11 De-Bloat (Startup Remediation)
 
