@@ -20,3 +20,7 @@ Run Instructions:
 2. (Optional) Create a scheduled task to run Win11DebloatStartup.cmd at startup as SYSTEM
 
 Admin can opt out by removing the task or deleting the folder.
+
+<img width="180" height="81" alt="Screenshot 2026-01-22 032224" src="https://github.com/user-attachments/assets/e51cd2ed-aa2a-4749-ac57-3b398811eae0" />
+<img width="163" height="33" alt="Screenshot 2026-01-22 032218" src="https://github.com/user-attachments/assets/01d724d4-0a6c-492e-a3e8-471d7b6dc3e4" />
+<img width="625" height="381" alt="Screenshot 2026-01-22 032133" src="https://github.com/user-attachments/assets/53d545e3-e9b0-4e54-b3b5-6ab3d91b94b1" />
